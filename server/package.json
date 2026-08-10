@@ -1,0 +1,22 @@
+{
+  "name": "Employee Management System",
+  "version": "1.0.0",
+  "description": "A MERN stack-based Employee Management System for managing employees, roles, and organizational data.",
+  "main": "server.js",
+  "scripts": {
+    "Start": "npm run dev",
+    "dev": "nodemon server.js"
+  },
+  "author": "Zain bin Ishfaq",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.9.1",
+    "multer": "^2.2.0"
+  }
+}
